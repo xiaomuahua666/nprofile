@@ -2,7 +2,7 @@
 import React from 'react'
 import { motion } from 'motion/react'
 import { Magnetic } from '@/components/ui/magnetic'
-import { EMAIL, SOCIAL_LINKS, PROJECTS } from './data'
+import { EMAIL, SOCIAL_LINKS, PROJECTS, BIG_PROJECTS } from './data'
 
 const VARIANTS_CONTAINER = {
   hidden: { opacity: 0 },
@@ -90,6 +90,20 @@ export default function Personal() {
               className="w-24 h-24 md:w-32 md:h-32 rounded-xl object-cover ring-1 ring-zinc-200 dark:ring-zinc-800"
             />
           </div>
+        </div>
+      </motion.section>
+
+      <motion.section
+        variants={VARIANTS_SECTION}
+        transition={TRANSITION_SECTION}
+      >
+        <h3 className="mb-4 md:mb-5 text-base md:text-lg font-medium">大玩意…?</h3>
+        <div className="flex flex-wrap gap-2 md:gap-3 max-w-4xl">
+          {BIG_PROJECTS.map((project) => (
+            <MagneticSocialLink key={project.name} link={project.link}>
+              <span className="font-medium text-sm md:text-base">{project.name}</span>
+            </MagneticSocialLink>
+          ))}
         </div>
       </motion.section>
 
