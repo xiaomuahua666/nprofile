@@ -86,6 +86,13 @@ export const PROJECTS: Project[] = [
   },
 ]
 
+export const BIG_PROJECTS: Project[] = [
+  {
+    name: '麻花的备忘录',
+    link: 'https://gossip.mahua.uk',
+  },
+]
+
 export const EMAIL = 'mahua@mahua.uk'
 
 type FriendLink = {
