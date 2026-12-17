@@ -61,10 +61,6 @@ export const PROJECTS: Project[] = [
     link: 'https://dmhpro.top',
   },
   {
-    name: '高中电子教材',
-    link: 'https://pan.mahua.uk/s/dJHo',
-  },
-  {
     name: '心宿',
     link: 'https://xinsu.dmhpro.top',
   },
