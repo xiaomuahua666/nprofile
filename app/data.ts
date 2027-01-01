@@ -21,20 +21,12 @@ export const SOCIAL_LINKS: SocialLink[] = [
 
 export const PROJECTS: Project[] = [
   {
-    name: '2048',
-    link: 'https://2048.mahua.uk/',
-  },
-  {
     name: '贪吃蛇',
     link: 'https://snake.dmhpro.top/',
   },
   {
     name: '跳一跳',
     link: 'https://jump.dmhpro.top/',
-  },
-  {
-    name: 'Minesweeper',
-    link: 'https://minesweeper.mahua.uk/',
   },
   {
     name: '2fa 验证',
@@ -84,8 +76,12 @@ export const PROJECTS: Project[] = [
 
 export const BIG_PROJECTS: Project[] = [
   {
-    name: '麻花的备忘录',
-    link: 'https://gossip.mahua.uk',
+    name: '2048',
+    link: 'https://2048.mahua.uk/',
+  },
+  {
+    name: '扫雷',
+    link: 'https://minesweeper.mahua.uk/',
   },
 ]
 
